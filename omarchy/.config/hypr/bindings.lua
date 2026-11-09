@@ -11,6 +11,7 @@
 hl.unbind("SUPER + Return")
 hl.unbind("SUPER + SHIFT + Return")
 hl.unbind("SUPER + SHIFT + S")
+hl.unbind("ALT + Space")
 
 hl.bind(
 	"SUPER + Return",
@@ -202,3 +203,16 @@ hl.config({
 		gaps_out = 1,
 	},
 })
+
+-- Dictation keys from before Alt + Space and Right Alt became the defaults.
+-- Remove these lines to give the keys back to applications.
+if o.dictation_installed and o.dictation_installed() then
+	o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+	o.bind_hold(
+		"SHIFT + F9",
+		"Start dictation (push-to-talk)",
+		"omarchy-dictation start",
+		"Stop dictation (push-to-talk)",
+		"omarchy-dictation stop"
+	)
+end
