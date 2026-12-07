@@ -13,6 +13,9 @@ hl.unbind("SUPER + SHIFT + Return")
 hl.unbind("SUPER + SHIFT + S")
 hl.unbind("ALT + Space")
 hl.unbind("PRINT")
+hl.unbind("SUPER + M")
+
+hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" })
 
 o.bind("PRINT", "Screenshot", "omarchy screenshot --editor=overlay")
 
