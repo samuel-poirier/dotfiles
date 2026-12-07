@@ -12,6 +12,9 @@ hl.unbind("SUPER + Return")
 hl.unbind("SUPER + SHIFT + Return")
 hl.unbind("SUPER + SHIFT + S")
 hl.unbind("ALT + Space")
+hl.unbind("PRINT")
+
+o.bind("PRINT", "Screenshot", "omarchy screenshot --editor=overlay")
 
 hl.bind(
 	"SUPER + Return",
